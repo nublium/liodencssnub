@@ -178,6 +178,20 @@ color: #ffd27a !important; }
 
 /* COMMENT BOX */
 
+#pageContainer center {
+display: flex !important;
+flex-direction: column !important; }
+#pageContainer center center {
+display: block !important; }
+#pageContainer > center > p {
+margin: 0px !important; }
+#pageContainer center > .alert {
+order: -2; }
+div#commentBox, #makeComment, #commentErrors {
+order: -1; }
+#makeComment {
+margin-bottom: 30px !important; }
+
 div#commentBox {
     background: #0e0f13 !important;
     color: #cfccc4 !important;
@@ -676,6 +690,10 @@ letter-spacing: 2px !important;
 text-transform: uppercase !important;
     text-shadow: none !important;
 box-shadow: none !important; }
+
+input[type="submit"], input[type="button"], button, .btn {
+max-width: 100% !important;
+white-space: normal !important; }
 
 button:hover, .btn:hover, .btn-default:hover, button.button:hover,
 input[type="submit"]:hover, input[type="button"]:hover {
